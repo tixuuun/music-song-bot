@@ -1,0 +1,8 @@
+unzip music-song-bot.zip
+cd music-song-bot
+git init
+git remote add origin https://github.com/tixuuun/music-song-bot.git
+git add .
+git commit -m "Initial commit: Telegram song bot"
+git branch -M main
+git push -u origin main
